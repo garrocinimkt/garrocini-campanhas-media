@@ -1,0 +1,42 @@
+name: Meta Auto-Publish Queue (Instagram & Stories)
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: meta-autopublish-queue
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish-due-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Meta Queue Publisher
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
+        run: node scripts/publish_meta_queue.mjs
+
+      - name: Commit updated queue status
+        run: |
+          if [ -n "$(git status --porcelain queue/)" ]; then
+            git config user.name "Garrocini Auto-Publisher"
+            git config user.email "actions@github.com"
+            git add queue/
+            git commit -m "chore(queue): update published status [skip ci]"
+            git push
+          fi
