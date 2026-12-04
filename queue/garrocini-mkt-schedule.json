@@ -1,0 +1,22 @@
+{
+  "clientId": "garrocini-mkt",
+  "updatedAt": "2026-12-04T01:55:26.411Z",
+  "items": [
+    {
+      "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
+      "clientId": "garrocini-mkt",
+      "title": "#06 · Cafe Bom Humor",
+      "campaignName": "#06-Camp.Embalagens",
+      "channel": "ig_feed",
+      "scheduledAt": "2026-12-03T23:10:00-03:00",
+      "scheduledUnix": 1796350200,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/06-camp.embalagens/06.cafe-bom-humor/coffee_pouch_on_wooden_counter_e8d4ede9_2k.jpg"
+      ],
+      "caption": "Antes do primeiro gole ninguém promete simpatia — mas essa embalagem já faz metade do trabalho por você. ☕😄✨\n\nNa criação da BOM HUMOR, o visor vazado em formato de sorriso usa os próprios grãos torrados lá dentro pra dar expressão e personalidade à marca — leve, memorável e com cara de produto que chama atenção de longe na prateleira.\n\nPorque café bom conquista no aroma, mas o design certo conquista no primeiro olhar.\n\nFala a verdade: não dá vontade de começar a manhã com esse pacote em cima da mesa? 👇\n\n#designdeembalagem #branding #cafeespecial #torrefacao #packagingdesign #cafeteria #identidadevisual #garrocinimkt",
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-04T01:55:26.411Z"
+    }
+  ]
+}
