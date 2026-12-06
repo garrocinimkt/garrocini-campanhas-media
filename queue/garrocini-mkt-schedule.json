@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-06T14:25:08.316Z",
+  "updatedAt": "2026-12-06T14:41:03.922Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -34,9 +34,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/06-camp.embalagens/06.cafe-bom-humor/coffee_pouch_on_wooden_counter_e8d4ede9_2k_14f510f.jpg"
       ],
       "caption": "Antes do primeiro gole ninguém promete simpatia — mas essa embalagem já faz metade do trabalho por você. ☕😄✨\n\nNa criação da BOM HUMOR, o visor vazado em formato de sorriso usa os próprios grãos torrados lá dentro pra dar expressão e personalidade à marca — leve, memorável e com cara de produto que chama atenção de longe na prateleira.\n\nPorque café bom conquista no aroma, mas o design certo conquista no primeiro olhar.\n\nFala a verdade: não dá vontade de começar a manhã com esse pacote em cima da mesa? 👇\n\n#designdeembalagem #branding #cafeespecial #torrefacao #packagingdesign #cafeteria #identidadevisual #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-06T14:16:59.825Z"
+      "createdAt": "2026-12-06T14:16:59.825Z",
+      "metaId": "17924726529242700",
+      "publishedAt": "2026-12-06T14:40:55.117Z",
+      "lastError": null,
+      "updatedAt": "2026-12-06T14:40:55.117Z"
     },
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796568000__ig_story",
@@ -50,9 +54,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/06-camp.embalagens/06.cafe-bom-humor/solicitando_formato_bem_enquadrado_fa0cb4db_2k_ffa0460.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-06T14:16:59.825Z"
+      "createdAt": "2026-12-06T14:16:59.825Z",
+      "metaId": "18039124724900696",
+      "publishedAt": "2026-12-06T14:41:03.921Z",
+      "lastError": null,
+      "updatedAt": "2026-12-06T14:41:03.921Z"
     },
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796654400__fb_story",
