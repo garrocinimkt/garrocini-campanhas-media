@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-06T14:41:03.922Z",
+  "updatedAt": "2026-12-07T17:24:51.226Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -74,9 +74,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/06-camp.embalagens/06.cafe-bom-humor/solicitando_formato_bem_enquadrado_fa0cb4db_2k_ffa0460.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-06T14:25:08.316Z"
+      "createdAt": "2026-12-06T14:25:08.316Z",
+      "metaId": "983883937862524",
+      "publishedAt": "2026-12-07T17:24:51.226Z",
+      "lastError": null,
+      "updatedAt": "2026-12-07T17:24:51.226Z"
     }
   ]
 }
