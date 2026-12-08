@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-08T04:47:08.847Z",
+  "updatedAt": "2026-12-08T17:14:44.286Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -96,9 +96,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-08_dia-da-familia/03_6c51388.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:15:24.610Z"
+      "createdAt": "2026-12-08T04:15:24.610Z",
+      "metaId": "18118785556841197",
+      "publishedAt": "2026-12-08T17:14:28.649Z",
+      "lastError": null,
+      "updatedAt": "2026-12-08T17:14:28.649Z"
     },
     {
       "id": "garrocini-mkt__2026-12-08_dia-da-familia__1796731200__ig_story",
@@ -112,9 +116,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-08_dia-da-familia/04_7f8a41b.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:15:24.624Z"
+      "createdAt": "2026-12-08T04:15:24.624Z",
+      "metaId": "18108405056347373",
+      "publishedAt": "2026-12-08T17:14:38.039Z",
+      "lastError": null,
+      "updatedAt": "2026-12-08T17:14:38.039Z"
     },
     {
       "id": "garrocini-mkt__2026-12-08_dia-da-familia__1796731200__fb_story",
@@ -128,9 +136,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-08_dia-da-familia/04_7f8a41b.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:15:24.624Z"
+      "createdAt": "2026-12-08T04:15:24.624Z",
+      "metaId": "1943782333274914",
+      "publishedAt": "2026-12-08T17:14:44.286Z",
+      "lastError": null,
+      "updatedAt": "2026-12-08T17:14:44.286Z"
     },
     {
       "id": "garrocini-mkt__2026-12-08_18h_lontra-chales-natureza__1796763600__ig_feed",
