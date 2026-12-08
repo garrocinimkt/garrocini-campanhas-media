@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-08T04:25:56.441Z",
+  "updatedAt": "2026-12-08T04:47:08.847Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -2716,6 +2716,56 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-08T04:25:56.441Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-31_reveillon__1798736400__ig_feed",
+      "clientId": "garrocini-mkt",
+      "title": "31/12/2026 · Reveillon",
+      "campaignName": "#01-Camp.Dia de",
+      "channel": "ig_feed",
+      "scheduledAt": "2026-12-31T14:00:00-03:00",
+      "scheduledUnix": 1798736400,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-31_reveillon/01_49c88ee.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-31_reveillon/02_04a75c8.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-31_reveillon/03_2fbcc7a.jpg"
+      ],
+      "caption": "A virada de ano mexe com a cabeça de todo consumidor: é a hora em que todo mundo decide descansar melhor, cuidar da saúde e tirar planos do papel! 🐧✨\n\nSalva essas 3 ideias para transformar a energia do Réveillon (31/12) em procura real logo na primeira semana de 2027:\n\n01 · POUSADAS DE MONTANHA & CAMPO\nMuita gente foge da muvuca das festas e prefere descansar em janeiro. Divulgue pacotes de \"Desacelere em Janeiro\" destacando silêncio, natureza, café da manhã artesanal e disponibilidade real das próximas semanas.\n\n02 · BICICLETAS & ESPORTES\nO começo do ano é o pico das metas de atividade física. Crie a ação \"Metas 2027 na Prática\": revisão pronta para tirar a bike parada da garagem ou kit iniciante com atendimento consultivo na loja.\n\n03 · CLÍNICAS DE SAÚDE, MEDICINA, FISIO & PSICOLOGIA\nSeguindo rigorosamente as normas éticas (CFM/COFFITO/CFP), publique um checklist educativo e acolhedor de \"Como organizar sua saúde física e emocional para 2027\" — conteúdo útil que posiciona sua clínica como referência de cuidado preventivo.\n\nConta aqui nos comentários: qual é a principal meta da sua empresa para 2027? 👇\n\nSe você quer entrar no novo ano com posicionamento forte, marketing estruturado e calendário previsível, a Garrocini caminha com você:\n📲 Chame no Direct ou WhatsApp: (14) 99909-3319\n🌐 Você também pode simular valores para Clínicas & Escritórios direto no nosso site (link na bio).\n📍 Atendimento presencial em Bauru/SP e remoto para todo o Brasil.\n\n#Reveillon2026 #AnoNovo2027 #CalendarioComercial #MarketingEstrategico #GarrociniMkt #Hotelaria #Esportes #SaudeEBemEstar #IdeiasDeConteudo #AgenciaEmBauru",
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-08T04:47:08.839Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-31_reveillon__1798736400__ig_story",
+      "clientId": "garrocini-mkt",
+      "title": "31/12/2026 · Reveillon",
+      "campaignName": "#01-Camp.Dia de",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-31T14:00:00-03:00",
+      "scheduledUnix": 1798736400,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-31_reveillon/04_e6198a7.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-08T04:47:08.840Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-31_reveillon__1798736400__fb_story",
+      "clientId": "garrocini-mkt",
+      "title": "31/12/2026 · Reveillon",
+      "campaignName": "#01-Camp.Dia de",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-31T14:00:00-03:00",
+      "scheduledUnix": 1798736400,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-31_reveillon/04_e6198a7.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-08T04:47:08.840Z"
     }
   ]
 }
