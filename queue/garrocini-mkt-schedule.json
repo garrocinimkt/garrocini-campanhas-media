@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-09T02:39:42.934Z",
+  "updatedAt": "2026-12-09T15:30:32.611Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -218,9 +218,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-09_12h_hotel-atendimento-humano/woman_walking_carrying_wooden_tray_b1bc336e_2k_b786f2a.jpg"
       ],
       "caption": "Resolver rápido hoje virou o básico. Os dados mais recentes do mercado mostram que a grande maioria das pessoas espera agilidade no atendimento, mas a verdade é que ninguém sai contando para os amigos só porque foi atendido depressa.\n\nO que fica guardado na memória é o jeito como a gente é recebido. É o olhar calmo depois de uma viagem cansativa, a escuta de verdade quando algo dá errado, o cuidado que nenhum roteiro automático consegue copiar.\n\nVelocidade tira a pendência da frente. Presença humana transforma um atendimento comum em motivo para voltar.\n\nQual foi a última vez que alguém mudou o seu dia só pela forma como te recebeu? ☕✨\n\n#AtendimentoHumano #ExperienciaDoCliente #Hospitalidade #GestaoDePessoas #CulturaDeServico #MarcaComAlma #GarrociniMkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:15:48.148Z"
+      "createdAt": "2026-12-08T04:15:48.148Z",
+      "metaId": "18340844005278724",
+      "publishedAt": "2026-12-09T15:30:19.147Z",
+      "lastError": null,
+      "updatedAt": "2026-12-09T15:30:19.147Z"
     },
     {
       "id": "garrocini-mkt__2026-12-09_12h_hotel-atendimento-humano__1796828400__ig_story",
@@ -234,9 +238,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-09_12h_hotel-atendimento-humano/seja_o_mais_fiel_original_33d9ca4a_2k_e0dd3ea.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:15:48.148Z"
+      "createdAt": "2026-12-08T04:15:48.148Z",
+      "metaId": "18137052070794950",
+      "publishedAt": "2026-12-09T15:30:26.139Z",
+      "lastError": null,
+      "updatedAt": "2026-12-09T15:30:26.139Z"
     },
     {
       "id": "garrocini-mkt__2026-12-09_12h_hotel-atendimento-humano__1796828400__fb_story",
@@ -250,9 +258,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-09_12h_hotel-atendimento-humano/seja_o_mais_fiel_original_33d9ca4a_2k_e0dd3ea.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:15:48.148Z"
+      "createdAt": "2026-12-08T04:15:48.148Z",
+      "metaId": "1665348405330418",
+      "publishedAt": "2026-12-09T15:30:32.611Z",
+      "lastError": null,
+      "updatedAt": "2026-12-09T15:30:32.611Z"
     },
     {
       "id": "garrocini-mkt__2026-12-09_18h_hotelaria-amenities-desliga__1796850000__ig_feed",
