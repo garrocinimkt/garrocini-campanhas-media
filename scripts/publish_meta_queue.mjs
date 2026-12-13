@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Robô Automático de Publicação Meta (Instagram Feed/Stories + Facebook Stories)
- * Executado via GitHub Actions a cada 15 minutos.
+ * Executado via GitHub Actions (10 crons estratégicos/dia + workflow_dispatch).
  * Lê todos os arquivos queue/*-schedule.json e publica itens pendentes cujo horário chegou.
  */
 import fs from 'node:fs';
@@ -11,7 +11,8 @@ const GRAPH_BASE = 'https://graph.facebook.com/v21.0';
 const META_ACCESS_TOKEN = String(process.env.META_ACCESS_TOKEN || '').trim();
 const META_IG_USER_ID = String(process.env.META_IG_USER_ID || '').trim();
 const META_FB_PAGE_ID = String(process.env.META_FB_PAGE_ID || '').trim();
-const MAX_DELAY_SECONDS = 6 * 3600; // Não publica se passou de 6h do horário agendado
+const MAX_DELAY_SECONDS = Number(process.env.MAX_DELAY_SECONDS || 24 * 3600); // Janela de tolerância de 24h
+const EARLY_GRACE_SECONDS = 180; // Margem de 3 minutos antes do horário agendado
 
 if (!META_ACCESS_TOKEN) {
   console.error('❌ META_ACCESS_TOKEN ausente nos GitHub Actions Secrets.');
@@ -161,11 +162,12 @@ async function main() {
       const targetUnix = Number(item.scheduledUnix || Math.floor(Date.parse(item.scheduledAt) / 1000));
       if (!Number.isFinite(targetUnix)) continue;
 
-      if (nowUnix < targetUnix) continue;
+      if (nowUnix + EARLY_GRACE_SECONDS < targetUnix) continue;
 
       if (nowUnix - targetUnix > MAX_DELAY_SECONDS) {
+        const hours = Math.round(MAX_DELAY_SECONDS / 3600);
         item.status = 'expired';
-        item.lastError = 'Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.';
+        item.lastError = `Janela de ${hours}h ultrapassada — cancelado por segurança para não postar fora de hora.`;
         item.updatedAt = new Date().toISOString();
         changed = true;
         console.log(`⚠️ Expirado: ${item.id}`);
@@ -191,11 +193,12 @@ async function main() {
         item.updatedAt = new Date().toISOString();
         changed = true;
         console.log(`✅ Publicado com sucesso! metaId=${metaId}`);
+        await sleep(1500);
       } catch (err) {
         item.attempts = Number(item.attempts || 0) + 1;
         item.lastError = err.message;
         item.updatedAt = new Date().toISOString();
-        if (item.attempts >= 3) {
+        if (item.attempts >= 5) {
           item.status = 'error';
         }
         changed = true;
