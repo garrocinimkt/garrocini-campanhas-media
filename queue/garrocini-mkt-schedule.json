@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-13T03:07:35.544Z",
+  "updatedAt": "2026-12-13T03:50:03.349Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -267,119 +267,6 @@
       "updatedAt": "2026-12-09T15:30:32.611Z"
     },
     {
-      "id": "garrocini-mkt__2026-12-09_18h_hotelaria-amenities-desliga__1796850000__ig_feed",
-      "clientId": "garrocini-mkt",
-      "title": "Hotelaria Amenities — Kit Banho Luva Deslizante",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "ig_feed",
-      "scheduledAt": "2026-12-09T18:00:00-03:00",
-      "scheduledUnix": 1796850000,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-09_18h_hotelaria-amenities-desliga/hotel_amenity_kit_packaging_on_9e600aaa_2k_d2e5580.jpg"
-      ],
-      "caption": "O melhor amenity de hotel não é o mais caro — é o que faz o hóspede mudar fisicamente do modo correria para o modo descanso. ✈️🛁✨\n\nNa criação da MODO AVIÃO, a luva deslizante vira um interruptor tátil de transformação: ao puxar a fita lateral de gorgurão para revelar o sabonete artesanal e os sais de lavanda, o visor da caixa desliza saindo de Modo Correria para Modo Avião e Descanso enquanto o ícone metálico trava na posição ligada.\n\nNa hotelaria, quando a embalagem cria um micro-ritual interativo em cima da bancada, ela vira foto espontânea nos Stories dos hóspedes e eleva a percepção da estadia inteira.\n\nSe você encontrasse um kit desses no quarto do hotel, ia levar a caixinha de lembrança pra casa? Conta aqui 👇\n\n#designdeembalagem #branding #hotelaria #amenities #packagingdesign #identidadevisual #criatividade #garrocinimkt",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:15:53.101Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-10T05:53:45.494Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-09_18h_hotelaria-amenities-desliga__1796850000__ig_story",
-      "clientId": "garrocini-mkt",
-      "title": "Hotelaria Amenities — Kit Banho Luva Deslizante",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "ig_story",
-      "scheduledAt": "2026-12-09T18:00:00-03:00",
-      "scheduledUnix": 1796850000,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-09_18h_hotelaria-amenities-desliga/2_cd00d6f.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:15:53.101Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-10T05:53:45.494Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-09_18h_hotelaria-amenities-desliga__1796850000__fb_story",
-      "clientId": "garrocini-mkt",
-      "title": "Hotelaria Amenities — Kit Banho Luva Deslizante",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "fb_story",
-      "scheduledAt": "2026-12-09T18:00:00-03:00",
-      "scheduledUnix": 1796850000,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-09_18h_hotelaria-amenities-desliga/2_cd00d6f.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:15:53.101Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-10T05:53:45.494Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-10_12h_polvo-anao-brasileiro__1796914800__ig_feed",
-      "clientId": "garrocini-mkt",
-      "title": "Polvo-Anão Brasileiro (Radar BR — Jornal Nacional)",
-      "campaignName": "#02-Camp.Palheta de Cor",
-      "channel": "ig_feed",
-      "scheduledAt": "2026-12-10T12:00:00-03:00",
-      "scheduledUnix": 1796914800,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/01_09ad8c9.jpg",
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/02_82f136c.jpg",
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/03_65635be.jpg",
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/04_cca861a.jpg",
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/05_8dd9d7c.jpg",
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/06_f898783.jpg"
-      ],
-      "caption": "O menor polvo do Brasil virou assunto nos noticiários e acabou nos entregando uma das combinações de cor mais inteligentes da natureza 🐙✨\n\nMesmo pequenininho, o polvo-anão brasileiro impressiona pelo controle dos tons na pele: âmbar-ocre e terracota-areia aquecem o visual, enquanto o reflexo turquesa e o preto da pupila criam um contraste limpo, moderno e impossível de ignorar.\n\nEnquanto ele usa essas cores para se camuflar na costa brasileira, no posicionamento da sua empresa a lógica é exatamente o contrário: usar cor e estratégia para se destacar da multidão. No carrossel, mostramos como aplicar essa paleta em cafeterias especiais, clínicas odontológicas com comunicação sóbria e ética e marcas de moda.\n\nQuer tirar seu Instagram da camuflagem e transformar presença digital em autoridade de verdade? Com a nossa frente de Marketing e Gestão de Redes Sociais, cada postagem tem intenção. Dá para simular os valores no nosso site pelo link na bio ou falar direto no WhatsApp (14) 99909-3319 📲\n\nConta pra gente nos comentários: qual próximo animal você quer ver virar paleta por aqui? 👇\n\n#ANaturezaDeuALetra #PaletaDeCores #MarketingDigital #PosicionamentoDeMarca #DesignEstrategico #Colorimetria #GarrociniMkt",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:07.393Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-10T21:42:32.793Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-10_12h_polvo-anao-brasileiro__1796914800__ig_story",
-      "clientId": "garrocini-mkt",
-      "title": "Polvo-Anão Brasileiro (Radar BR — Jornal Nacional)",
-      "campaignName": "#02-Camp.Palheta de Cor",
-      "channel": "ig_story",
-      "scheduledAt": "2026-12-10T12:00:00-03:00",
-      "scheduledUnix": 1796914800,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/07_972c3e3.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:07.393Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-10T21:42:32.793Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-10_12h_polvo-anao-brasileiro__1796914800__fb_story",
-      "clientId": "garrocini-mkt",
-      "title": "Polvo-Anão Brasileiro (Radar BR — Jornal Nacional)",
-      "campaignName": "#02-Camp.Palheta de Cor",
-      "channel": "fb_story",
-      "scheduledAt": "2026-12-10T12:00:00-03:00",
-      "scheduledUnix": 1796914800,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/07_972c3e3.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:07.393Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-10T21:42:32.793Z"
-    },
-    {
       "id": "garrocini-mkt__2026-12-10_18h_raposa-google-meu-negocio__1796936400__ig_feed",
       "clientId": "garrocini-mkt",
       "title": "Raposa · Marketing: Google Meu Negócio p/ Lojas de Bairro (M2 Processo)",
@@ -442,116 +329,6 @@
       "updatedAt": "2026-12-10T21:43:10.690Z"
     },
     {
-      "id": "garrocini-mkt__2026-12-11_09h_amigo-secreto-confraternizacoes__1796990400__ig_feed",
-      "clientId": "garrocini-mkt",
-      "title": "Época: Amigo Secreto & Confraternizações",
-      "campaignName": "#01-Camp.Dia de",
-      "channel": "ig_feed",
-      "scheduledAt": "2026-12-11T09:00:00-03:00",
-      "scheduledUnix": 1796990400,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/01_95e187f.jpg",
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/02_70debe2.jpg",
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/03_e6986b2.jpg"
-      ],
-      "caption": "Dezembro chega com a agenda cheia de confraternizações, mesas lotadas e aquela clássica missão de encontrar o presente certo para o amigo secreto. 🎁✨\n\nE para quem empreende, essa semana não é só festa: é uma janela de ouro para aparecer com leveza, caprichar na apresentação e fazer a sua marca ser lembrada no momento exato em que as pessoas estão escolhendo onde comer, viajar, se cuidar ou comprar.\n\nNeste carrossel, separamos 3 ideias práticas para inspirar negócios de áreas totalmente diferentes: Culinária Japonesa, Hostel e Chalés e Odontologia (sempre com comunicação ética e educativa). 👆\n\nUma marca bem apresentada transforma qualquer entrega, embalagem ou perfil em um presente que dá gosto de indicar. Na Garrocini Design & MKT, criamos identidade visual, materiais gráficos e projetos de design sob medida para valorizar cada detalhe do seu negócio, com atendimento presencial em Bauru/SP e remoto para todo o Brasil. 🎨\n\nQuer descobrir quanto custa dar uma cara nova para a sua marca? Você pode simular valores de forma rápida direto no nosso site pelo link na bio ou chamar a gente no WhatsApp: (14) 99909-3319. 💬\n\nAgora conta pra gente nos comentários: qual é o seu segmento e o que não pode faltar na sua vitrine ou no seu perfil neste fim de ano? 👇\n\n#AmigoSecreto #Confraternizacao #MarketingDeDezembro #IdentidadeVisual #DesignEstrategico #EmpreendedorismoBrasileiro #GarrociniMKT",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:45.508Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-12T04:10:49.379Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-11_09h_amigo-secreto-confraternizacoes__1796990400__ig_story",
-      "clientId": "garrocini-mkt",
-      "title": "Época: Amigo Secreto & Confraternizações",
-      "campaignName": "#01-Camp.Dia de",
-      "channel": "ig_story",
-      "scheduledAt": "2026-12-11T09:00:00-03:00",
-      "scheduledUnix": 1796990400,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/04_b4478a4.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:45.508Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-12T04:10:49.379Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-11_09h_amigo-secreto-confraternizacoes__1796990400__fb_story",
-      "clientId": "garrocini-mkt",
-      "title": "Época: Amigo Secreto & Confraternizações",
-      "campaignName": "#01-Camp.Dia de",
-      "channel": "fb_story",
-      "scheduledAt": "2026-12-11T09:00:00-03:00",
-      "scheduledUnix": 1796990400,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/04_b4478a4.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:45.508Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-12T04:10:49.379Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-11_18h_minimercado-autonomo-snack__1797022800__ig_feed",
-      "clientId": "garrocini-mkt",
-      "title": "Minimercado Autônomo (Radar EXAME) — Pote Domo",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "ig_feed",
-      "scheduledAt": "2026-12-11T18:00:00-03:00",
-      "scheduledUnix": 1797022800,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-11_18h_minimercado-autonomo-snack/snack_carrier_on_balcony_ledge_37a83aa6_2k_08a373f.jpg"
-      ],
-      "caption": "Quem desce no mercadinho do condomínio às 23h de pantufa sabe o drama de equilibrar bebida, snack e ainda apertar o botão do elevador. 🛗🥤🥜\n\nCom a expansão acelerada dos minimercados autônomos nos prédios brasileiros, embalagem inteligente resolve dores reais do dia a dia. Na criação da PIJAMA CLUB, projetamos um suporte arquitetônico 2-em-1 estilo Walk & Sip que encaixa o copo gelado com tampa domo de um lado e o mix crocante do outro — tudo equilibrado em uma mão só, deixando a outra livre pro elevador.\n\nQuando o design combina ergonomia brilhante com humor próximo da rotina do cliente, o produto vira conversa no prédio inteiro.\n\nQual combinação de bebida e snack você levaria nesse suporte 2-em-1 na madrugada? Conta aqui nos comentários 👇\n\n#designdeembalagem #branding #varejo #conveniencia #packagingdesign #identidadevisual #criatividade #garrocinimkt",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:50.600Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-12T04:10:49.379Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-11_18h_minimercado-autonomo-snack__1797022800__ig_story",
-      "clientId": "garrocini-mkt",
-      "title": "Minimercado Autônomo (Radar EXAME) — Pote Domo",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "ig_story",
-      "scheduledAt": "2026-12-11T18:00:00-03:00",
-      "scheduledUnix": 1797022800,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-11_18h_minimercado-autonomo-snack/2_32bb6a6.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:50.600Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-12T04:10:49.379Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-11_18h_minimercado-autonomo-snack__1797022800__fb_story",
-      "clientId": "garrocini-mkt",
-      "title": "Minimercado Autônomo (Radar EXAME) — Pote Domo",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "fb_story",
-      "scheduledAt": "2026-12-11T18:00:00-03:00",
-      "scheduledUnix": 1797022800,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-11_18h_minimercado-autonomo-snack/2_32bb6a6.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:16:50.600Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança para não postar fora de hora.",
-      "updatedAt": "2026-12-12T04:10:49.379Z"
-    },
-    {
       "id": "garrocini-mkt__2026-12-12_12h_lemure-moda-boutique__1797087600__ig_feed",
       "clientId": "garrocini-mkt",
       "title": "Lêmure · Varejo: Lojas de Moda & Boutiques (M3 Campanha)",
@@ -612,60 +389,6 @@
       "publishedAt": "2026-12-12T19:36:45.258Z",
       "lastError": null,
       "updatedAt": "2026-12-12T19:36:45.258Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797109200__ig_feed",
-      "clientId": "garrocini-mkt",
-      "title": "Varejo Ótica — Cartela Blister Moldada",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "ig_feed",
-      "scheduledAt": "2026-12-12T18:00:00-03:00",
-      "scheduledUnix": 1797109200,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/1_456249e.jpg"
-      ],
-      "caption": "Quando os próprios produtos encaixados na cartela já desenham o conceito inteiro da marca em meio segundo. 👓👀✨\n\nNa criação da EM FOCO, usamos a engenharia de produto-símbolo na cartela minimalista: o próprio cordão preto de óculos traça o contorno dos aros nas canaletas do papel, enquanto os dois blisters circulares com flanelas verde-limão e centros pretos formam um par de olhos em foco absoluto — com o mini-spray antirreflexo fechando o centro.\n\nDesign premiado não precisa gritar na gôndola: ele usa inteligência visual para prender o olhar e fazer o cliente sorrir na hora.\n\nManda esse post para aquele amigo que usa óculos e vive procurando o paninho de limpar lente 😂👇\n\n#designdeembalagem #branding #otica #oculos #packagingdesign #identidadevisual #criatividade #garrocinimkt",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:17:13.689Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança.",
-      "updatedAt": "2026-12-13T03:07:35.543Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797109200__ig_story",
-      "clientId": "garrocini-mkt",
-      "title": "Varejo Ótica — Cartela Blister Moldada",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "ig_story",
-      "scheduledAt": "2026-12-12T18:00:00-03:00",
-      "scheduledUnix": 1797109200,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/2_00453d3.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:17:13.689Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança.",
-      "updatedAt": "2026-12-13T03:07:35.543Z"
-    },
-    {
-      "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797109200__fb_story",
-      "clientId": "garrocini-mkt",
-      "title": "Varejo Ótica — Cartela Blister Moldada",
-      "campaignName": "#06-Camp.Embalagens",
-      "channel": "fb_story",
-      "scheduledAt": "2026-12-12T18:00:00-03:00",
-      "scheduledUnix": 1797109200,
-      "imageUrls": [
-        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/2_00453d3.jpg"
-      ],
-      "caption": "",
-      "status": "expired",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:17:13.689Z",
-      "lastError": "Janela de 6h ultrapassada — cancelado por segurança.",
-      "updatedAt": "2026-12-13T03:07:35.543Z"
     },
     {
       "id": "garrocini-mkt__2026-12-13_12h_alstroemeria-durantei__1797174000__ig_feed",
@@ -1477,10 +1200,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-21_inicio-do-verao/02_4a72b8d.jpg",
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-21_inicio-do-verao/03_e3334e7.jpg"
       ],
-      "caption": "",
+      "caption": "O verão começa oficialmente no dia 21 de dezembro — e com ele muda completamente a rotina, o desejo de consumo e o que o seu cliente pesquisa no celular! 🦩☀️\n\nSalva essas 3 ideias práticas para entrar na alta temporada com o pé direito:\n\n01 · SORVETERIAS\nNada vende mais sorvete do que desejo visual imediato. Grave um Reels curto de 15 segundos em luz natural mostrando a textura de um sabor edição limitada de verão (frutas tropicais ou refrescante) e coloque o endereço e horário bem visíveis na tela.\n\n02 · HOTÉIS & POUSADAS DE PRAIA / LITORAL\nQuem ainda está decidindo a viagem de janeiro quer facilidade. Monte um carrossel rápido de \"Roteiro perfeito de 48h por aqui\" (praia + gastronomia + descanso) e direcione direto para reserva sem burocracia no WhatsApp.\n\n03 · CLÍNICAS DE ESTÉTICA & DERMATOLOGIA\nNo verão cresce muito a busca por cuidados com a pele. Seguindo 100% a ética médica (CFM), publique um guia educativo claro e salvável sobre reaplicação de protetor solar, hidratação e cuidados pós-praia — conteúdo que gera autoridade real e atrai pacientes qualificados.\n\nMe conta aqui nos comentários: o verão aquece ou esfria as vendas no seu segmento? 👇\n\nQuer estruturar sua presença digital e campanhas de alta temporada com a Garrocini?\n📲 Chame no Direct ou WhatsApp: (14) 99909-3319\n🌐 Você também pode simular valores para Hotelaria & Turismo direto no nosso site (link na bio).\n📍 Atendimento presencial em Bauru/SP e remoto para todo o Brasil.\n\n#InicioDoVerao #Verao2027 #CalendarioComercial #MarketingEstrategico #IdeiasDeConteudo #GarrociniMKT #AgenciaEmBauru",
       "status": "pending",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:20:55.989Z"
+      "createdAt": "2026-12-08T04:20:55.989Z",
+      "evalKey": "garrocini-mkt::#01-Camp.Dia de::Lote Inicial::2026-12-21_Inicio-do-Verao",
+      "folderName": "2026-12-21_Inicio-do-Verao",
+      "updatedAt": "2026-12-13T03:50:03.343Z"
     },
     {
       "id": "garrocini-mkt__2026-12-21_inicio-do-verao__1797854400__ig_story",
@@ -1872,10 +1598,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-25_natal/02_81afb4f.jpg",
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/lote-inicial/01-camp.dia-de/2026-12-25_natal/03_b7ddb4c.jpg"
       ],
-      "caption": "",
+      "caption": "Feliz Natal! 🎄🐱 O Natal é a maior data do comércio brasileiro — mas o que realmente diferencia as marcas mais lembradas não é quem grita promoção mais alto, e sim quem entrega praticidade, cuidado e relacionamento antes e depois da ceia!\n\nSalva essas 3 ações inteligentes para aproveitar o movimento de fim de ano e começar janeiro já com vendas engatilhadas:\n\n01 · DOCERIAS & CAFETERIAS\nQuem encomenda kits presenteáveis com apresentação caprichada volta no ano inteiro. Use os Stories e o WhatsApp para abrir lotes organizados com prazo claro, embalagens temáticas e retirada rápida para as confraternizações de fim de ano.\n\n02 · COSMÉTICOS, JOALHERIAS & ÓTICAS\nPresente de última hora não pode gerar dúvida. Um guia visual por faixa de preço já com sacola pronta para entrega ou retirada imediata resolve a decisão em segundos e eleva o ticket médio.\n\n03 · CONTABILIDADE & CONSULTORIA B2B\nNo mercado corporativo, o fim de ano é ouro para retenção! Seguindo 100% as normas do CFC e sem apelo mercantilista, envie uma mensagem personalizada de gratidão junto com o calendário dos primeiros prazos de 2027 — cuidado e previsibilidade fidelizam por anos.\n\nMe conta aqui nos comentários: qual foi o maior aprendizado ou conquista da sua marca neste Natal? 👇\n\nQuer estruturar sua vitrine, embalagens e campanhas para vender com consistência em 2027?\n📲 Chame no Direct ou WhatsApp: (14) 99909-3319\n🌐 Você também pode simular valores para Varejo direto no nosso site (link na bio).\n📍 Atendimento presencial em Bauru/SP e remoto para todo o Brasil.\n\n#Natal2026 #FelizNatal #CalendarioComercial #Varejo #MarketingEstrategico #IdeiasDeConteudo #GarrociniMKT",
       "status": "pending",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:22:21.597Z"
+      "createdAt": "2026-12-08T04:22:21.597Z",
+      "evalKey": "garrocini-mkt::#01-Camp.Dia de::Lote Inicial::2026-12-25_Natal",
+      "folderName": "2026-12-25_Natal",
+      "updatedAt": "2026-12-13T03:50:03.349Z"
     },
     {
       "id": "garrocini-mkt__2026-12-25_natal__1798200000__ig_story",
@@ -2856,6 +2585,313 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-08T04:47:08.840Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-11_09h_amigo-secreto-confraternizacoes__1797163200__ig_feed",
+      "clientId": "garrocini-mkt",
+      "title": "Época: Amigo Secreto & Confraternizações",
+      "campaignName": "#01-Camp.Dia de",
+      "evalKey": "garrocini-mkt::#01-Camp.Dia de::#01.Lote-05-12-2026::2026-12-11_09h_Amigo-Secreto-Confraternizacoes",
+      "folderName": "2026-12-11_09h_Amigo-Secreto-Confraternizacoes",
+      "channel": "ig_feed",
+      "scheduledAt": "2026-12-13T09:00:00-03:00",
+      "scheduledUnix": 1797163200,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/01_95e187f.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/02_70debe2.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/03_e6986b2.jpg"
+      ],
+      "caption": "Dezembro chega com a agenda cheia de confraternizações, mesas lotadas e aquela clássica missão de encontrar o presente certo para o amigo secreto. 🎁✨\n\nE para quem empreende, essa semana não é só festa: é uma janela de ouro para aparecer com leveza, caprichar na apresentação e fazer a sua marca ser lembrada no momento exato em que as pessoas estão escolhendo onde comer, viajar, se cuidar ou comprar.\n\nNeste carrossel, separamos 3 ideias práticas para inspirar negócios de áreas totalmente diferentes: Culinária Japonesa, Hostel e Chalés e Odontologia (sempre com comunicação ética e educativa). 👆\n\nUma marca bem apresentada transforma qualquer entrega, embalagem ou perfil em um presente que dá gosto de indicar. Na Garrocini Design & MKT, criamos identidade visual, materiais gráficos e projetos de design sob medida para valorizar cada detalhe do seu negócio, com atendimento presencial em Bauru/SP e remoto para todo o Brasil. 🎨\n\nQuer descobrir quanto custa dar uma cara nova para a sua marca? Você pode simular valores de forma rápida direto no nosso site pelo link na bio ou chamar a gente no WhatsApp: (14) 99909-3319. 💬\n\nAgora conta pra gente nos comentários: qual é o seu segmento e o que não pode faltar na sua vitrine ou no seu perfil neste fim de ano? 👇\n\n#AmigoSecreto #Confraternizacao #MarketingDeDezembro #IdentidadeVisual #DesignEstrategico #EmpreendedorismoBrasileiro #GarrociniMKT",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-11T09:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-11_09h_amigo-secreto-confraternizacoes__1797163200__ig_story",
+      "clientId": "garrocini-mkt",
+      "title": "Época: Amigo Secreto & Confraternizações",
+      "campaignName": "#01-Camp.Dia de",
+      "evalKey": "garrocini-mkt::#01-Camp.Dia de::#01.Lote-05-12-2026::2026-12-11_09h_Amigo-Secreto-Confraternizacoes",
+      "folderName": "2026-12-11_09h_Amigo-Secreto-Confraternizacoes",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-13T09:00:00-03:00",
+      "scheduledUnix": 1797163200,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/04_b4478a4.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-11T09:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-11_09h_amigo-secreto-confraternizacoes__1797163200__fb_story",
+      "clientId": "garrocini-mkt",
+      "title": "Época: Amigo Secreto & Confraternizações",
+      "campaignName": "#01-Camp.Dia de",
+      "evalKey": "garrocini-mkt::#01-Camp.Dia de::#01.Lote-05-12-2026::2026-12-11_09h_Amigo-Secreto-Confraternizacoes",
+      "folderName": "2026-12-11_09h_Amigo-Secreto-Confraternizacoes",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-13T09:00:00-03:00",
+      "scheduledUnix": 1797163200,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/01-camp.dia-de/2026-12-11_09h_amigo-secreto-confraternizacoes/04_b4478a4.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-11T09:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-10_12h_polvo-anao-brasileiro__1797271200__ig_feed",
+      "clientId": "garrocini-mkt",
+      "title": "Polvo-Anão Brasileiro (Radar BR — Jornal Nacional)",
+      "campaignName": "#02-Camp.Palheta de Cor",
+      "evalKey": "garrocini-mkt::#02-Camp.Palheta de Cor::#01.Lote-05-12-2026::2026-12-10_12h_Polvo-Anao-Brasileiro",
+      "folderName": "2026-12-10_12h_Polvo-Anao-Brasileiro",
+      "channel": "ig_feed",
+      "scheduledAt": "2026-12-14T15:00:00-03:00",
+      "scheduledUnix": 1797271200,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/01_09ad8c9.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/02_82f136c.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/03_65635be.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/04_cca861a.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/05_8dd9d7c.jpg",
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/06_f898783.jpg"
+      ],
+      "caption": "O menor polvo do Brasil virou assunto nos noticiários e acabou nos entregando uma das combinações de cor mais inteligentes da natureza 🐙✨\n\nMesmo pequenininho, o polvo-anão brasileiro impressiona pelo controle dos tons na pele: âmbar-ocre e terracota-areia aquecem o visual, enquanto o reflexo turquesa e o preto da pupila criam um contraste limpo, moderno e impossível de ignorar.\n\nEnquanto ele usa essas cores para se camuflar na costa brasileira, no posicionamento da sua empresa a lógica é exatamente o contrário: usar cor e estratégia para se destacar da multidão. No carrossel, mostramos como aplicar essa paleta em cafeterias especiais, clínicas odontológicas com comunicação sóbria e ética e marcas de moda.\n\nQuer tirar seu Instagram da camuflagem e transformar presença digital em autoridade de verdade? Com a nossa frente de Marketing e Gestão de Redes Sociais, cada postagem tem intenção. Dá para simular os valores no nosso site pelo link na bio ou falar direto no WhatsApp (14) 99909-3319 📲\n\nConta pra gente nos comentários: qual próximo animal você quer ver virar paleta por aqui? 👇\n\n#ANaturezaDeuALetra #PaletaDeCores #MarketingDigital #PosicionamentoDeMarca #DesignEstrategico #Colorimetria #GarrociniMkt",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-10T12:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-10_12h_polvo-anao-brasileiro__1797271200__ig_story",
+      "clientId": "garrocini-mkt",
+      "title": "Polvo-Anão Brasileiro (Radar BR — Jornal Nacional)",
+      "campaignName": "#02-Camp.Palheta de Cor",
+      "evalKey": "garrocini-mkt::#02-Camp.Palheta de Cor::#01.Lote-05-12-2026::2026-12-10_12h_Polvo-Anao-Brasileiro",
+      "folderName": "2026-12-10_12h_Polvo-Anao-Brasileiro",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-14T15:00:00-03:00",
+      "scheduledUnix": 1797271200,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/07_972c3e3.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-10T12:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-10_12h_polvo-anao-brasileiro__1797271200__fb_story",
+      "clientId": "garrocini-mkt",
+      "title": "Polvo-Anão Brasileiro (Radar BR — Jornal Nacional)",
+      "campaignName": "#02-Camp.Palheta de Cor",
+      "evalKey": "garrocini-mkt::#02-Camp.Palheta de Cor::#01.Lote-05-12-2026::2026-12-10_12h_Polvo-Anao-Brasileiro",
+      "folderName": "2026-12-10_12h_Polvo-Anao-Brasileiro",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-14T15:00:00-03:00",
+      "scheduledUnix": 1797271200,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/02-camp.palheta-de-cor/2026-12-10_12h_polvo-anao-brasileiro/07_972c3e3.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-10T12:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-09_18h_hotelaria-amenities-desliga__1797346800__ig_feed",
+      "clientId": "garrocini-mkt",
+      "title": "Hotelaria Amenities — Kit Banho Luva Deslizante",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-09_18h_Hotelaria-Amenities-Desliga",
+      "folderName": "2026-12-09_18h_Hotelaria-Amenities-Desliga",
+      "channel": "ig_feed",
+      "scheduledAt": "2026-12-15T12:00:00-03:00",
+      "scheduledUnix": 1797346800,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-09_18h_hotelaria-amenities-desliga/hotel_amenity_kit_packaging_on_9e600aaa_2k_d2e5580.jpg"
+      ],
+      "caption": "O melhor amenity de hotel não é o mais caro — é o que faz o hóspede mudar fisicamente do modo correria para o modo descanso. ✈️🛁✨\n\nNa criação da MODO AVIÃO, a luva deslizante vira um interruptor tátil de transformação: ao puxar a fita lateral de gorgurão para revelar o sabonete artesanal e os sais de lavanda, o visor da caixa desliza saindo de Modo Correria para Modo Avião e Descanso enquanto o ícone metálico trava na posição ligada.\n\nNa hotelaria, quando a embalagem cria um micro-ritual interativo em cima da bancada, ela vira foto espontânea nos Stories dos hóspedes e eleva a percepção da estadia inteira.\n\nSe você encontrasse um kit desses no quarto do hotel, ia levar a caixinha de lembrança pra casa? Conta aqui 👇\n\n#designdeembalagem #branding #hotelaria #amenities #packagingdesign #identidadevisual #criatividade #garrocinimkt",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-09T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-09_18h_hotelaria-amenities-desliga__1797346800__ig_story",
+      "clientId": "garrocini-mkt",
+      "title": "Hotelaria Amenities — Kit Banho Luva Deslizante",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-09_18h_Hotelaria-Amenities-Desliga",
+      "folderName": "2026-12-09_18h_Hotelaria-Amenities-Desliga",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-15T12:00:00-03:00",
+      "scheduledUnix": 1797346800,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-09_18h_hotelaria-amenities-desliga/2_cd00d6f.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-09T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-09_18h_hotelaria-amenities-desliga__1797346800__fb_story",
+      "clientId": "garrocini-mkt",
+      "title": "Hotelaria Amenities — Kit Banho Luva Deslizante",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-09_18h_Hotelaria-Amenities-Desliga",
+      "folderName": "2026-12-09_18h_Hotelaria-Amenities-Desliga",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-15T12:00:00-03:00",
+      "scheduledUnix": 1797346800,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-09_18h_hotelaria-amenities-desliga/2_cd00d6f.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-09T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-11_18h_minimercado-autonomo-snack__1797606000__ig_feed",
+      "clientId": "garrocini-mkt",
+      "title": "Minimercado Autônomo (Radar EXAME) — Pote Domo",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-11_18h_Minimercado-Autonomo-Snack",
+      "folderName": "2026-12-11_18h_Minimercado-Autonomo-Snack",
+      "channel": "ig_feed",
+      "scheduledAt": "2026-12-18T12:00:00-03:00",
+      "scheduledUnix": 1797606000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-11_18h_minimercado-autonomo-snack/snack_carrier_on_balcony_ledge_37a83aa6_2k_08a373f.jpg"
+      ],
+      "caption": "Quem desce no mercadinho do condomínio às 23h de pantufa sabe o drama de equilibrar bebida, snack e ainda apertar o botão do elevador. 🛗🥤🥜\n\nCom a expansão acelerada dos minimercados autônomos nos prédios brasileiros, embalagem inteligente resolve dores reais do dia a dia. Na criação da PIJAMA CLUB, projetamos um suporte arquitetônico 2-em-1 estilo Walk & Sip que encaixa o copo gelado com tampa domo de um lado e o mix crocante do outro — tudo equilibrado em uma mão só, deixando a outra livre pro elevador.\n\nQuando o design combina ergonomia brilhante com humor próximo da rotina do cliente, o produto vira conversa no prédio inteiro.\n\nQual combinação de bebida e snack você levaria nesse suporte 2-em-1 na madrugada? Conta aqui nos comentários 👇\n\n#designdeembalagem #branding #varejo #conveniencia #packagingdesign #identidadevisual #criatividade #garrocinimkt",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-11T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-11_18h_minimercado-autonomo-snack__1797606000__ig_story",
+      "clientId": "garrocini-mkt",
+      "title": "Minimercado Autônomo (Radar EXAME) — Pote Domo",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-11_18h_Minimercado-Autonomo-Snack",
+      "folderName": "2026-12-11_18h_Minimercado-Autonomo-Snack",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-18T12:00:00-03:00",
+      "scheduledUnix": 1797606000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-11_18h_minimercado-autonomo-snack/2_32bb6a6.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-11T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-11_18h_minimercado-autonomo-snack__1797606000__fb_story",
+      "clientId": "garrocini-mkt",
+      "title": "Minimercado Autônomo (Radar EXAME) — Pote Domo",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-11_18h_Minimercado-Autonomo-Snack",
+      "folderName": "2026-12-11_18h_Minimercado-Autonomo-Snack",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-18T12:00:00-03:00",
+      "scheduledUnix": 1797606000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-11_18h_minimercado-autonomo-snack/2_32bb6a6.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-11T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797789600__ig_feed",
+      "clientId": "garrocini-mkt",
+      "title": "Varejo Ótica — Cartela Blister Moldada",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-12_18h_Otica-Blister-Visao",
+      "folderName": "2026-12-12_18h_Otica-Blister-Visao",
+      "channel": "ig_feed",
+      "scheduledAt": "2026-12-20T15:00:00-03:00",
+      "scheduledUnix": 1797789600,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/1_456249e.jpg"
+      ],
+      "caption": "Quando os próprios produtos encaixados na cartela já desenham o conceito inteiro da marca em meio segundo. 👓👀✨\n\nNa criação da EM FOCO, usamos a engenharia de produto-símbolo na cartela minimalista: o próprio cordão preto de óculos traça o contorno dos aros nas canaletas do papel, enquanto os dois blisters circulares com flanelas verde-limão e centros pretos formam um par de olhos em foco absoluto — com o mini-spray antirreflexo fechando o centro.\n\nDesign premiado não precisa gritar na gôndola: ele usa inteligência visual para prender o olhar e fazer o cliente sorrir na hora.\n\nManda esse post para aquele amigo que usa óculos e vive procurando o paninho de limpar lente 😂👇\n\n#designdeembalagem #branding #otica #oculos #packagingdesign #identidadevisual #criatividade #garrocinimkt",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-12T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797789600__ig_story",
+      "clientId": "garrocini-mkt",
+      "title": "Varejo Ótica — Cartela Blister Moldada",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-12_18h_Otica-Blister-Visao",
+      "folderName": "2026-12-12_18h_Otica-Blister-Visao",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-20T15:00:00-03:00",
+      "scheduledUnix": 1797789600,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/2_00453d3.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-12T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
+    },
+    {
+      "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797789600__fb_story",
+      "clientId": "garrocini-mkt",
+      "title": "Varejo Ótica — Cartela Blister Moldada",
+      "campaignName": "#06-Camp.Embalagens",
+      "evalKey": "garrocini-mkt::#06-Camp.Embalagens::#01.Lote-05-12-2026::2026-12-12_18h_Otica-Blister-Visao",
+      "folderName": "2026-12-12_18h_Otica-Blister-Visao",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-20T15:00:00-03:00",
+      "scheduledUnix": 1797789600,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/2_00453d3.jpg"
+      ],
+      "caption": "",
+      "status": "pending",
+      "attempts": 0,
+      "lastError": null,
+      "rescheduledFrom": "2026-12-12T18:00:00-03:00",
+      "createdAt": "2026-12-13T03:50:03.349Z"
     }
   ]
 }
