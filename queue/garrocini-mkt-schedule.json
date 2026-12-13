@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-13T17:40:50.572Z",
+  "updatedAt": "2026-12-13T21:01:16.283Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -469,9 +469,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-13_18h_axolote-ia-whatsapp-24h/03_3a66bd2.jpg"
       ],
       "caption": "Aquele robô travado de digite 1, digite 2 ficou no passado — e hoje irrita mais do que ajuda. 🤖💬\n\nA novidade que está virando o jogo para clínicas, pousadas e hotéis no Brasil são os agentes de IA multimodais rodando direto no WhatsApp com a API oficial: eles entendem áudios longos, conversam de forma natural, checam horários ou diárias em tempo real e passam o cliente pronto para sua equipe só quando o caso precisa de toque humano.\n\nQuem responde em 10 segundos às 22h fecha o agendamento que o concorrente só ia ver no outro dia de manhã.\n\nArraste o carrossel até o final pra ver o que muda na rotina da sua recepção e como medir o retorno em 30 dias. 👉\n\nMe conta aqui: hoje na sua clínica ou hotel, quanto tempo em média um cliente espera pra receber a primeira resposta no WhatsApp? 👇\n\nSe quiser implementar um ecossistema inteligente de site, atendimento e IA pro seu negócio, dá pra simular pelo link na bio ou chamar no WhatsApp (14) 99909-3319.\n\n#agentedeia #whatsappbusiness #automacao #clinicas #hotelaria #atendimento24h #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:17:46.441Z"
+      "createdAt": "2026-12-08T04:17:46.441Z",
+      "metaId": "18121351991146806",
+      "publishedAt": "2026-12-13T21:00:57.698Z",
+      "lastError": null,
+      "updatedAt": "2026-12-13T21:00:57.698Z"
     },
     {
       "id": "garrocini-mkt__2026-12-13_18h_axolote-ia-whatsapp-24h__1797195600__ig_story",
@@ -485,9 +489,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-13_18h_axolote-ia-whatsapp-24h/04_7ed943c.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:17:46.441Z"
+      "createdAt": "2026-12-08T04:17:46.441Z",
+      "metaId": "17911972983656374",
+      "publishedAt": "2026-12-13T21:01:08.262Z",
+      "lastError": null,
+      "updatedAt": "2026-12-13T21:01:08.262Z"
     },
     {
       "id": "garrocini-mkt__2026-12-13_18h_axolote-ia-whatsapp-24h__1797195600__fb_story",
@@ -501,9 +509,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-13_18h_axolote-ia-whatsapp-24h/04_7ed943c.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:17:46.441Z"
+      "createdAt": "2026-12-08T04:17:46.441Z",
+      "metaId": "1951756555807977",
+      "publishedAt": "2026-12-13T21:01:14.781Z",
+      "lastError": null,
+      "updatedAt": "2026-12-13T21:01:14.781Z"
     },
     {
       "id": "garrocini-mkt__2026-12-14_12h_moda-circular-caixa-viagem__1797260400__ig_feed",
