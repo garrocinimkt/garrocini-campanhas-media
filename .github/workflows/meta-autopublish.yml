@@ -2,7 +2,16 @@ name: Meta Auto-Publish Queue (Instagram & Stories)
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '2 12 * * *'
+    - cron: '33 12 * * *'
+    - cron: '2 15 * * *'
+    - cron: '33 15 * * *'
+    - cron: '2 18 * * *'
+    - cron: '33 18 * * *'
+    - cron: '2 21 * * *'
+    - cron: '33 21 * * *'
+    - cron: '2 0 * * *'
+    - cron: '33 0 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -38,5 +47,11 @@ jobs:
             git config user.email "actions@github.com"
             git add queue/
             git commit -m "chore(queue): update published status [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main || true
+              if git push; then
+                break
+              fi
+              sleep 3
+            done
           fi
