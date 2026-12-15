@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-15T15:01:04.124Z",
+  "updatedAt": "2026-12-15T21:01:02.650Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -713,9 +713,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-15_18h_confeitaria-detalhe-maos/man_leaning_on_service_counter_31a5addd_2k_acdc17e.jpg"
       ],
       "caption": "Muita gente acha que o cliente só repara no que chama atenção de longe. Na prática, o que fideliza quase sempre mora no silêncio de um cuidado pequeno.\n\nÉ o ponto certo de uma receita feita sem pressa, o laço bem acabado na caixinha, a temperatura da loja, o jeito calmo de sugerir algo novo sem empurrar venda.\n\nNo primeiro contato, o detalhe talvez passe batido. No segundo, ele já virou saudade.\n\nQual pequeno capricho faz você voltar sempre no mesmo lugar? 🍰✨\n\n#ConfeitariaArtesanal #DetalhesQueImportam #Empreendedorismo #NegociosLocais #ExperienciaDoCliente #BrandingNaPratica #GarrociniMkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:18:33.568Z"
+      "createdAt": "2026-12-08T04:18:33.568Z",
+      "metaId": "18120968705325474",
+      "publishedAt": "2026-12-15T21:00:43.777Z",
+      "lastError": null,
+      "updatedAt": "2026-12-15T21:00:43.777Z"
     },
     {
       "id": "garrocini-mkt__2026-12-15_18h_confeitaria-detalhe-maos__1797368400__ig_story",
@@ -729,9 +733,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-15_18h_confeitaria-detalhe-maos/solicitar_formato_bem_enquadrado_d182b500_2k_195a41c.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:18:33.568Z"
+      "createdAt": "2026-12-08T04:18:33.568Z",
+      "metaId": "18032838092864732",
+      "publishedAt": "2026-12-15T21:00:54.805Z",
+      "lastError": null,
+      "updatedAt": "2026-12-15T21:00:54.805Z"
     },
     {
       "id": "garrocini-mkt__2026-12-15_18h_confeitaria-detalhe-maos__1797368400__fb_story",
@@ -745,9 +753,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-15_18h_confeitaria-detalhe-maos/solicitar_formato_bem_enquadrado_d182b500_2k_195a41c.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:18:33.568Z"
+      "createdAt": "2026-12-08T04:18:33.568Z",
+      "metaId": "1509006314433995",
+      "publishedAt": "2026-12-15T21:01:01.149Z",
+      "lastError": null,
+      "updatedAt": "2026-12-15T21:01:01.149Z"
     },
     {
       "id": "garrocini-mkt__2026-12-16_12h_sorveteria-sacola-termica__1797433200__ig_feed",
