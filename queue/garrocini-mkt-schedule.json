@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-15T21:01:02.650Z",
+  "updatedAt": "2026-12-16T15:01:11.079Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -773,9 +773,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-16_12h_sorveteria-sacola-termica/1_656d2ab.jpg"
       ],
       "caption": "Quando a alça da sacola vira um picolé gigante na sua mão — e a própria embalagem prova que o sorvete não vai derreter no caminho. 🍦🧊🌴\n\nNa criação da NÃO DERRETE, combinamos alça escultural com prova física do benefício: o topo recortado em forma de picolé encaixa palitos reais de madeira bétula como alça rígida, enquanto a janela térmica de parede dupla deixa os cristais gelados e a condensação fresca visíveis no meio do calor do verão.\n\nNo delivery e take-away, uma sacola com essa engenharia vira propaganda viva andando pelo calçadão inteiro.\n\nQual sabor de gelato merece viajar pra casa dentro de uma sacola dessas? Pistache ou frutas vermelhas? Conta aqui 👇\n\n#designdeembalagem #branding #gelateria #sorveteria #gastronomia #packagingdesign #criatividade #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:18:38.145Z"
+      "createdAt": "2026-12-08T04:18:38.145Z",
+      "metaId": "18102916388495868",
+      "publishedAt": "2026-12-16T15:00:48.861Z",
+      "lastError": null,
+      "updatedAt": "2026-12-16T15:00:48.861Z"
     },
     {
       "id": "garrocini-mkt__2026-12-16_12h_sorveteria-sacola-termica__1797433200__ig_story",
@@ -789,9 +793,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-16_12h_sorveteria-sacola-termica/2_19641db.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:18:38.145Z"
+      "createdAt": "2026-12-08T04:18:38.145Z",
+      "metaId": "18125773537976385",
+      "publishedAt": "2026-12-16T15:01:01.594Z",
+      "lastError": null,
+      "updatedAt": "2026-12-16T15:01:01.594Z"
     },
     {
       "id": "garrocini-mkt__2026-12-16_12h_sorveteria-sacola-termica__1797433200__fb_story",
@@ -805,9 +813,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-16_12h_sorveteria-sacola-termica/2_19641db.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:18:38.145Z"
+      "createdAt": "2026-12-08T04:18:38.145Z",
+      "metaId": "2181013575864381",
+      "publishedAt": "2026-12-16T15:01:09.578Z",
+      "lastError": null,
+      "updatedAt": "2026-12-16T15:01:09.578Z"
     },
     {
       "id": "garrocini-mkt__2026-12-16_18h_suricato-clinica-odonto__1797454800__ig_feed",
