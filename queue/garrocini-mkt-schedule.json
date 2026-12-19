@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-18T21:01:24.366Z",
+  "updatedAt": "2026-12-19T15:01:08.833Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -1144,9 +1144,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-19_12h_academia-constancia-treino/studio_owner_adjusting_pilates_s-_2cdab543_2k_8199d38.jpg"
       ],
       "caption": "Na segunda-feira de sol, com tênis novo e playlist animada, quase todo mundo consegue começar. O desafio de verdade mora nos dias comuns, quando o clima fecha, a agenda aperta e a vontade some.\n\nServe para o treino, serve para um negócio e serve para qualquer marca que quer ser lembrada de verdade. Picos de entusiasmo fazem barulho por uma semana, mas é o ritmo quieto de aparecer sempre que constrói resultado.\n\nNão precisa de perfeição. Precisa de presença nos dias em que ninguém está aplaudindo.\n\nQual hábito você tem defendido mesmo nas terças chuvosas? 🌧️✨\n\n#Constancia #RotinaSaudavel #EstudioDePilates #EmpreendedorismoReal #DisciplinaLeve #ConstrucaoDeMarca #GarrociniMkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:19:58.283Z"
+      "createdAt": "2026-12-08T04:19:58.283Z",
+      "metaId": "18143429602633095",
+      "publishedAt": "2026-12-19T15:00:48.993Z",
+      "lastError": null,
+      "updatedAt": "2026-12-19T15:00:48.993Z"
     },
     {
       "id": "garrocini-mkt__2026-12-19_12h_academia-constancia-treino__1797692400__ig_story",
@@ -1160,9 +1164,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-19_12h_academia-constancia-treino/seja_o_mais_fiel_original_0e72e9ea_2k_396b431.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:19:58.283Z"
+      "createdAt": "2026-12-08T04:19:58.283Z",
+      "metaId": "17895238389619657",
+      "publishedAt": "2026-12-19T15:01:00.383Z",
+      "lastError": null,
+      "updatedAt": "2026-12-19T15:01:00.383Z"
     },
     {
       "id": "garrocini-mkt__2026-12-19_12h_academia-constancia-treino__1797692400__fb_story",
@@ -1176,9 +1184,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-19_12h_academia-constancia-treino/seja_o_mais_fiel_original_0e72e9ea_2k_396b431.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:19:58.284Z"
+      "createdAt": "2026-12-08T04:19:58.284Z",
+      "metaId": "2366262824195027",
+      "publishedAt": "2026-12-19T15:01:07.331Z",
+      "lastError": null,
+      "updatedAt": "2026-12-19T15:01:07.331Z"
     },
     {
       "id": "garrocini-mkt__2026-12-19_18h_azeite-vidro-rotulo-vazado__1797714000__ig_feed",
