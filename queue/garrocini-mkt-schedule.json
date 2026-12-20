@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-20T15:01:52.227Z",
+  "updatedAt": "2026-12-20T18:01:02.948Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -3063,11 +3063,14 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/1_456249e.jpg"
       ],
       "caption": "Quando os próprios produtos encaixados na cartela já desenham o conceito inteiro da marca em meio segundo. 👓👀✨\n\nNa criação da EM FOCO, usamos a engenharia de produto-símbolo na cartela minimalista: o próprio cordão preto de óculos traça o contorno dos aros nas canaletas do papel, enquanto os dois blisters circulares com flanelas verde-limão e centros pretos formam um par de olhos em foco absoluto — com o mini-spray antirreflexo fechando o centro.\n\nDesign premiado não precisa gritar na gôndola: ele usa inteligência visual para prender o olhar e fazer o cliente sorrir na hora.\n\nManda esse post para aquele amigo que usa óculos e vive procurando o paninho de limpar lente 😂👇\n\n#designdeembalagem #branding #otica #oculos #packagingdesign #identidadevisual #criatividade #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
       "lastError": null,
       "rescheduledFrom": "2026-12-12T18:00:00-03:00",
-      "createdAt": "2026-12-13T03:50:03.349Z"
+      "createdAt": "2026-12-13T03:50:03.349Z",
+      "metaId": "18081228893753119",
+      "publishedAt": "2026-12-20T18:00:43.333Z",
+      "updatedAt": "2026-12-20T18:00:43.333Z"
     },
     {
       "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797789600__ig_story",
@@ -3083,11 +3086,14 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/2_00453d3.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
       "lastError": null,
       "rescheduledFrom": "2026-12-12T18:00:00-03:00",
-      "createdAt": "2026-12-13T03:50:03.349Z"
+      "createdAt": "2026-12-13T03:50:03.349Z",
+      "metaId": "18109028006011496",
+      "publishedAt": "2026-12-20T18:00:53.392Z",
+      "updatedAt": "2026-12-20T18:00:53.392Z"
     },
     {
       "id": "garrocini-mkt__2026-12-12_18h_otica-blister-visao__1797789600__fb_story",
@@ -3103,11 +3109,14 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-12_18h_otica-blister-visao/2_00453d3.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
       "lastError": null,
       "rescheduledFrom": "2026-12-12T18:00:00-03:00",
-      "createdAt": "2026-12-13T03:50:03.349Z"
+      "createdAt": "2026-12-13T03:50:03.349Z",
+      "metaId": "2333304597589170",
+      "publishedAt": "2026-12-20T18:01:01.447Z",
+      "updatedAt": "2026-12-20T18:01:01.447Z"
     }
   ]
 }
