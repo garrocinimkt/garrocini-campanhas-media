@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-20T18:01:02.948Z",
+  "updatedAt": "2026-12-20T21:01:45.102Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -1331,9 +1331,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-20_18h_lemure-pet-shop-bairro/03_d640320.jpg"
       ],
       "caption": "Em quase todo pet shop de bairro a cena se repete: sábado sem nenhum horário livre no banho e tosa, enquanto terça e quarta sobram vagas — e o tutor ainda acaba comprando ração pela internet porque esqueceu no meio da correria. 🐾🛁\n\nO diferencial do pet shop de bairro nunca vai ser brigar no centavo com grandes redes, e sim a proximidade com a rotina do pet. Com uma régua interna simples de retorno e lembrete de ração pelo WhatsApp, você preenche os dias de semana e vira o primeiro nome na cabeça do tutor.\n\nArraste o carrossel até o final pra ver os 3 passos desse processo e o que medir nos próximos 30 dias. 👉\n\nMe conta aqui: hoje no seu pet shop, quem mais vende — o banho e tosa ou a prateleira de rações e acessórios? 👇\n\nSe quiser organizar o atendimento no WhatsApp, o Google local e as campanhas de recorrência do seu pet shop, dá pra simular pelo link na bio ou chamar no WhatsApp (14) 99909-3319.\n\n#petshop #banhoetosa #mercadopet #varejolocal #fidelizacao #recorrencia #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:20:36.839Z"
+      "createdAt": "2026-12-08T04:20:36.839Z",
+      "metaId": "18188184757441921",
+      "publishedAt": "2026-12-20T21:01:17.251Z",
+      "lastError": null,
+      "updatedAt": "2026-12-20T21:01:17.251Z"
     },
     {
       "id": "garrocini-mkt__2026-12-20_18h_lemure-pet-shop-bairro__1797800400__ig_story",
@@ -1347,9 +1351,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-20_18h_lemure-pet-shop-bairro/04_9dbadb8.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:20:36.839Z"
+      "createdAt": "2026-12-08T04:20:36.839Z",
+      "metaId": "18126545018073347",
+      "publishedAt": "2026-12-20T21:01:32.189Z",
+      "lastError": null,
+      "updatedAt": "2026-12-20T21:01:32.189Z"
     },
     {
       "id": "garrocini-mkt__2026-12-20_18h_lemure-pet-shop-bairro__1797800400__fb_story",
@@ -1363,9 +1371,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-20_18h_lemure-pet-shop-bairro/04_9dbadb8.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:20:36.839Z"
+      "createdAt": "2026-12-08T04:20:36.839Z",
+      "metaId": "1516149607079193",
+      "publishedAt": "2026-12-20T21:01:43.601Z",
+      "lastError": null,
+      "updatedAt": "2026-12-20T21:01:43.601Z"
     },
     {
       "id": "garrocini-mkt__2026-12-21_inicio-do-verao__1797854400__ig_feed",
