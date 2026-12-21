@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-21T12:01:19.591Z",
+  "updatedAt": "2026-12-21T20:59:13.505Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -1455,9 +1455,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-21_18h_cha-gelado-standup-pouch/1_e39c176.jpg"
       ],
       "caption": "O verão chegou oficialmente hoje — e pede uma bebida que dê vontade de descascar na hora. 🍋🌺🧊\n\nNa criação da BREVE PAUSA, aplicamos a mecânica de camada peel-off em espiral no stand-up pouch: a película externa reproduz a textura porosa da casca de limão siciliano e da hortelã, descascando fisicamente como uma fruta fresca para revelar o chá rubi de hibisco gelado cheio de condensação por baixo.\n\nQuando o cliente interage fisicamente com a embalagem antes mesmo do primeiro gole, o frescor deixa de ser promessa e vira sensação real.\n\nVocê é mais do time chá gelado cítrico ou de frutas vermelhas no calor? Conta aqui nos comentários 👇\n\n#designdeembalagem #branding #chagelado #verao #gastronomia #packagingdesign #criatividade #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:21:00.989Z"
+      "createdAt": "2026-12-08T04:21:00.989Z",
+      "metaId": "18132012776017732",
+      "publishedAt": "2026-12-21T20:58:51.544Z",
+      "lastError": null,
+      "updatedAt": "2026-12-21T20:58:51.544Z"
     },
     {
       "id": "garrocini-mkt__2026-12-21_18h_cha-gelado-standup-pouch__1797886800__ig_story",
@@ -1471,9 +1475,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-21_18h_cha-gelado-standup-pouch/2_4575b7a.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:21:00.989Z"
+      "createdAt": "2026-12-08T04:21:00.989Z",
+      "metaId": "18125106088979535",
+      "publishedAt": "2026-12-21T20:59:03.612Z",
+      "lastError": null,
+      "updatedAt": "2026-12-21T20:59:03.612Z"
     },
     {
       "id": "garrocini-mkt__2026-12-21_18h_cha-gelado-standup-pouch__1797886800__fb_story",
@@ -1487,9 +1495,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-21_18h_cha-gelado-standup-pouch/2_4575b7a.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:21:00.989Z"
+      "createdAt": "2026-12-08T04:21:00.989Z",
+      "metaId": "1746633293699113",
+      "publishedAt": "2026-12-21T20:59:12.004Z",
+      "lastError": null,
+      "updatedAt": "2026-12-21T20:59:12.004Z"
     },
     {
       "id": "garrocini-mkt__2026-12-22_12h_lontra-pousadas-charme__1797951600__ig_feed",
