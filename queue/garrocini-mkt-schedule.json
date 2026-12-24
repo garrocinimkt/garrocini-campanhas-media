@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-23T21:01:29.838Z",
+  "updatedAt": "2026-12-24T15:01:11.768Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -1764,9 +1764,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-24_12h_otica-olhar-atento/man_observing_optical_shop_floor_992dd7ca_2k_1cdf922.jpg"
       ],
       "caption": "Olhar para o que está na frente é automático. Reparar de verdade em quem está do outro lado exige pausa, calma e vontade de escutar.\n\nEm dias cheios como os de fim de ano, todo mundo carrega alguma pressa, uma expectativa ou uma história que não cabe em um pedido rápido no balcão. Quem trabalha com gente sabe que a técnica resolve a escolha, mas é a sensibilidade que faz a pessoa se sentir compreendida.\n\nQue hoje o nosso olhar tenha menos pressa e mais cuidado com quem cruza o caminho. 👓✨\n\n#OlharAtento #AtendimentoComEmpatia #RelacoesHumanas #OticaContemporanea #FimDeAno #ExperienciaDeMarca #GarrociniMkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:21:59.177Z"
+      "createdAt": "2026-12-08T04:21:59.177Z",
+      "metaId": "18126427094073778",
+      "publishedAt": "2026-12-24T15:00:48.293Z",
+      "lastError": null,
+      "updatedAt": "2026-12-24T15:00:48.293Z"
     },
     {
       "id": "garrocini-mkt__2026-12-24_12h_otica-olhar-atento__1798124400__ig_story",
@@ -1780,9 +1784,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-24_12h_otica-olhar-atento/solicitando_formato_bem_enquadrado_890a9caf_2k_9291105.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:21:59.177Z"
+      "createdAt": "2026-12-08T04:21:59.177Z",
+      "metaId": "18136243009890591",
+      "publishedAt": "2026-12-24T15:01:02.472Z",
+      "lastError": null,
+      "updatedAt": "2026-12-24T15:01:02.472Z"
     },
     {
       "id": "garrocini-mkt__2026-12-24_12h_otica-olhar-atento__1798124400__fb_story",
@@ -1796,9 +1804,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-24_12h_otica-olhar-atento/solicitando_formato_bem_enquadrado_890a9caf_2k_9291105.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:21:59.177Z"
+      "createdAt": "2026-12-08T04:21:59.177Z",
+      "metaId": "2513637329162489",
+      "publishedAt": "2026-12-24T15:01:10.266Z",
+      "lastError": null,
+      "updatedAt": "2026-12-24T15:01:10.266Z"
     },
     {
       "id": "garrocini-mkt__2026-12-24_18h_joalheria-luva-deslizante__1798146000__ig_feed",
