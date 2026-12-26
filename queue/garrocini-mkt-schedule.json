@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-26T21:01:13.910Z",
+  "updatedAt": "2026-12-26T21:05:50.155Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -2115,11 +2115,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-26_18h_clinica-kit-skincare-origami/2_59221bc.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 1,
       "createdAt": "2026-12-08T04:22:59.989Z",
-      "lastError": "Missing or invalid image file",
-      "updatedAt": "2026-12-26T21:01:13.910Z"
+      "lastError": null,
+      "updatedAt": "2026-12-26T21:05:48.655Z",
+      "metaId": "1662428768991379",
+      "publishedAt": "2026-12-26T21:05:48.655Z"
     },
     {
       "id": "garrocini-mkt__2026-12-27_12h_peixe-beta-koi__1798383600__ig_feed",
