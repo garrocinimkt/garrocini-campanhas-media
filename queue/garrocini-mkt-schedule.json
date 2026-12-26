@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-25T21:01:48.818Z",
+  "updatedAt": "2026-12-26T15:01:16.195Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -2015,9 +2015,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-26_12h_raposa-meta-ads-raio-local/03_1546658.jpg"
       ],
       "caption": "Muita pizzaria e restaurante desiste de anunciar no Instagram dizendo que tráfego pago não dá retorno — quando na verdade o botão de turbinar estava mostrando a pizza às 10h da manhã pra quem mora a 15 km de distância. 🍕🎯\n\nNo tráfego de proximidade, o segredo não é gastar muito: é acertar o raio real onde sua entrega chega quente e aparecer exatamente na janela em que o vizinho está decidindo o que jantar.\n\nDeslize o carrossel até o final pra ver os 3 ajustes do protocolo interno e qual número olhar pra saber se o anúncio pagou a conta naquela noite. 👉\n\nMe conta aqui: hoje você já roda anúncios locais pro seu restaurante ou pizzaria, ou ainda depende só do orgânico? 👇\n\nSe quiser montar campanhas de tráfego pago local com foco em pedido direto e ROI real pro seu negócio, dá pra simular pelo link na bio ou chamar no WhatsApp (14) 99909-3319.\n\n#trafegopago #metaads #pizzaria #restaurante #marketinglocal #delivery #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:22:55.084Z"
+      "createdAt": "2026-12-08T04:22:55.084Z",
+      "metaId": "18125354383748776",
+      "publishedAt": "2026-12-26T15:00:58.496Z",
+      "lastError": null,
+      "updatedAt": "2026-12-26T15:00:58.496Z"
     },
     {
       "id": "garrocini-mkt__2026-12-26_12h_raposa-meta-ads-raio-local__1798297200__ig_story",
@@ -2031,9 +2035,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-26_12h_raposa-meta-ads-raio-local/04_bd98970.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:22:55.084Z"
+      "createdAt": "2026-12-08T04:22:55.084Z",
+      "metaId": "18104974346431074",
+      "publishedAt": "2026-12-26T15:01:07.501Z",
+      "lastError": null,
+      "updatedAt": "2026-12-26T15:01:07.501Z"
     },
     {
       "id": "garrocini-mkt__2026-12-26_12h_raposa-meta-ads-raio-local__1798297200__fb_story",
@@ -2047,9 +2055,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-26_12h_raposa-meta-ads-raio-local/04_bd98970.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:22:55.084Z"
+      "createdAt": "2026-12-08T04:22:55.084Z",
+      "metaId": "1514195900806260",
+      "publishedAt": "2026-12-26T15:01:14.694Z",
+      "lastError": null,
+      "updatedAt": "2026-12-26T15:01:14.694Z"
     },
     {
       "id": "garrocini-mkt__2026-12-26_18h_clinica-kit-skincare-origami__1798318800__ig_feed",
