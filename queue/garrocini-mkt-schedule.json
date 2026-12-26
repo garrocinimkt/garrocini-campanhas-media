@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-26T15:01:16.195Z",
+  "updatedAt": "2026-12-26T21:01:13.910Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -2075,9 +2075,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-26_18h_clinica-kit-skincare-origami/1_c4bf7ee.jpg"
       ],
       "caption": "Quando a própria engenharia da embalagem dosa o protocolo de skincare dia por dia — sem desperdício e sem plástico extra. 🌿🧴✨\n\nNa criação do kit DESDOBRA, projetamos uma caixa porcionadora hexagonal modular em dobradura origami com 7 abas individuais numeradas de Dia 01 a Dia 07: cada aba abre como uma pétala rígida liberando exatamente a ampola daquela dose enquanto o restante segue protegido.\n\nPara clínicas dermatológicas e marcas de estética, transformar a disciplina do tratamento em uma experiência arquitetônica eleva o valor percebido do protocolo inteiro.\n\nVocê também se sente muito mais disciplinado com o skincare quando cada dia já vem dosado certinho? Conta aqui 👇\n\n#designdeembalagem #branding #skincare #dermocosmeticos #clinicasdeestetica #packagingdesign #criatividade #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:22:59.989Z"
+      "createdAt": "2026-12-08T04:22:59.989Z",
+      "metaId": "17932329387451049",
+      "publishedAt": "2026-12-26T21:00:57.796Z",
+      "lastError": null,
+      "updatedAt": "2026-12-26T21:00:57.796Z"
     },
     {
       "id": "garrocini-mkt__2026-12-26_18h_clinica-kit-skincare-origami__1798318800__ig_story",
@@ -2091,9 +2095,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/06-camp.embalagens/2026-12-26_18h_clinica-kit-skincare-origami/2_59221bc.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:22:59.989Z"
+      "createdAt": "2026-12-08T04:22:59.989Z",
+      "metaId": "18110399867375403",
+      "publishedAt": "2026-12-26T21:01:10.989Z",
+      "lastError": null,
+      "updatedAt": "2026-12-26T21:01:10.989Z"
     },
     {
       "id": "garrocini-mkt__2026-12-26_18h_clinica-kit-skincare-origami__1798318800__fb_story",
@@ -2108,8 +2116,10 @@
       ],
       "caption": "",
       "status": "pending",
-      "attempts": 0,
-      "createdAt": "2026-12-08T04:22:59.989Z"
+      "attempts": 1,
+      "createdAt": "2026-12-08T04:22:59.989Z",
+      "lastError": "Missing or invalid image file",
+      "updatedAt": "2026-12-26T21:01:13.910Z"
     },
     {
       "id": "garrocini-mkt__2026-12-27_12h_peixe-beta-koi__1798383600__ig_feed",
