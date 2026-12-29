@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-28T21:01:41.584Z",
+  "updatedAt": "2026-12-29T15:01:01.457Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -2384,9 +2384,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-29_12h_livraria-ritmo-propio/bookstore_manager_reading_in_shop_6163617c_2k_12b94d0.jpg"
       ],
       "caption": "Nessa semana entre um ano e outro, existe uma mania silenciosa de achar que tudo precisa estar resolvido antes da virada. Que toda meta precisa nascer pronta e toda resposta precisa sair correndo.\n\nSó que as decisões mais interessantes quase nunca aparecem no meio do barulho. Elas amadurecem quando a gente abre um caderno sem pressa, lê duas páginas em paz e deixa o pensamento respirar um pouco.\n\nRespeitar o próprio ritmo não é atraso. É cuidado com o que vai durar.\n\nQual ideia boa merece um pouco mais de calma sua nesses últimos dias do ano? 📖🌿\n\n#RitmoProprio #LivrariaIndependente #CriatividadeComCalma #TempoDeQualidade #VidaDeEmpreendedor #ComunicacaoHumana #GarrociniMkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:23:58.460Z"
+      "createdAt": "2026-12-08T04:23:58.460Z",
+      "metaId": "17877393078642157",
+      "publishedAt": "2026-12-29T15:00:45.203Z",
+      "lastError": null,
+      "updatedAt": "2026-12-29T15:00:45.203Z"
     },
     {
       "id": "garrocini-mkt__2026-12-29_12h_livraria-ritmo-propio__1798556400__ig_story",
@@ -2400,9 +2404,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-29_12h_livraria-ritmo-propio/solicitar_formato_bem_enquadrado-_55602c74_2k_319145a.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:23:58.460Z"
+      "createdAt": "2026-12-08T04:23:58.460Z",
+      "metaId": "18181624795490314",
+      "publishedAt": "2026-12-29T15:00:53.563Z",
+      "lastError": null,
+      "updatedAt": "2026-12-29T15:00:53.563Z"
     },
     {
       "id": "garrocini-mkt__2026-12-29_12h_livraria-ritmo-propio__1798556400__fb_story",
@@ -2416,9 +2424,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/05-camp.camiseta/2026-12-29_12h_livraria-ritmo-propio/solicitar_formato_bem_enquadrado-_55602c74_2k_319145a.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:23:58.460Z"
+      "createdAt": "2026-12-08T04:23:58.460Z",
+      "metaId": "1173665408910122",
+      "publishedAt": "2026-12-29T15:00:59.957Z",
+      "lastError": null,
+      "updatedAt": "2026-12-29T15:00:59.957Z"
     },
     {
       "id": "garrocini-mkt__2026-12-29_18h_suplementos-blister-energia__1798578000__ig_feed",
