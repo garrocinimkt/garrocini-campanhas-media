@@ -1,6 +1,6 @@
 {
   "clientId": "garrocini-mkt",
-  "updatedAt": "2026-12-30T15:01:33.488Z",
+  "updatedAt": "2026-12-30T23:35:13.147Z",
   "items": [
     {
       "id": "garrocini-mkt__06.cafe-bom-humor__1796350200__ig_feed",
@@ -2571,9 +2571,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-30_18h_lontra-temporada-airbnb/03_40b7c11.jpg"
       ],
       "caption": "Na alta temporada de virada de ano, quem aluga casas ou apartamentos por temporada sabe o sufoco: troca corrida, hóspede perguntando onde fica o disjuntor às 23h e o medo constante de uma avaliação ruim derrubar o anúncio. 🔑🏡\n\nA diferença entre um anfitrião refém do celular e uma operação 5 estrelas está num processo interno enxuto de check-in, inspeção visual e acolhimento preventivo — que ainda abre a porta pra transformar hóspede de plataforma em reserva direta no ano seguinte.\n\nArraste o carrossel até o final pra ver os 3 passos práticos e o que acompanhar nos próximos 10 check-ins. 👉\n\nMe conta aqui: hoje qual é a pergunta que os hóspedes mais repetem quando chegam no seu imóvel de temporada? 👇\n\nSe quiser criar um guia digital elegante, página própria de reservas diretas e identidade visual pros seus imóveis de temporada, dá pra simular pelo link na bio ou chamar no WhatsApp (14) 99909-3319.\n\n#alugueldetemporada #shortstay #anfitriao #hotelaria #reservasdiretas #gestaodeimoveis #garrocinimkt",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:24:33.596Z"
+      "createdAt": "2026-12-08T04:24:33.596Z",
+      "metaId": "17932682982441362",
+      "publishedAt": "2026-12-30T23:34:53.395Z",
+      "lastError": null,
+      "updatedAt": "2026-12-30T23:34:53.395Z"
     },
     {
       "id": "garrocini-mkt__2026-12-30_18h_lontra-temporada-airbnb__1798664400__ig_story",
@@ -2587,9 +2591,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-30_18h_lontra-temporada-airbnb/04_1ad29ec.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:24:33.596Z"
+      "createdAt": "2026-12-08T04:24:33.596Z",
+      "metaId": "18117038075631169",
+      "publishedAt": "2026-12-30T23:35:03.762Z",
+      "lastError": null,
+      "updatedAt": "2026-12-30T23:35:03.762Z"
     },
     {
       "id": "garrocini-mkt__2026-12-30_18h_lontra-temporada-airbnb__1798664400__fb_story",
@@ -2603,9 +2611,13 @@
         "https://raw.githubusercontent.com/garrocinimkt/garrocini-campanhas-media/main/media/garrocini-mkt/01.lote-05-12-2026/07-camp.especialistas/2026-12-30_18h_lontra-temporada-airbnb/04_1ad29ec.jpg"
       ],
       "caption": "",
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-08T04:24:33.596Z"
+      "createdAt": "2026-12-08T04:24:33.596Z",
+      "metaId": "1162885226657443",
+      "publishedAt": "2026-12-30T23:35:11.647Z",
+      "lastError": null,
+      "updatedAt": "2026-12-30T23:35:11.647Z"
     },
     {
       "id": "garrocini-mkt__2026-12-31_18h_espumante-caixa-brinde__1798750800__ig_feed",
